@@ -15,5 +15,5 @@ and building tools that make the result easy to explore.
 
 ## About our repositories
 
-Our work is experimental and our repositories are all private. This page describes what we do, but the code
+Our work is experimental and our repositories are private. This page describes what we do, but the code
 is not publicly available.
